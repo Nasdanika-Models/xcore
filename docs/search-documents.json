@@ -1,694 +1,694 @@
 {
   "references/eClassifiers/XStructuralFeature/references/eStructuralFeatures/getBody/index.html": {
     "path": "XStructuralFeature/References/getBody",
-    "link-uuid": "f6ee7117-9bc9-48f5-b4a5-deefe0b2dfad",
+    "link-uuid": "926f288f-2a50-494f-b089-3088ef4eafab",
     "title": "getBody",
     "content": "Type XBlockExpression Multiplicity 0..1",
-    "timestamp": 1776333274502
+    "timestamp": 1776333502927
   },
   "references/eClassifiers/XDataType/index.html": {
-    "link-uuid": "cdb36df5-1c81-4b3e-89c7-28d121b4de83",
+    "link-uuid": "e3ab3fd8-f5c1-460b-a79c-889f785222a3",
     "title": "XDataType",
     "content": "Diagram ",
-    "timestamp": 1776333274103
+    "timestamp": 1776333502493
   },
   "references/eClassifiers/XDataType/references/eStructuralFeatures/createBody/index.html": {
     "path": "XDataType/References/createBody",
-    "link-uuid": "fd123a32-3738-4225-8982-00a780c4b13e",
+    "link-uuid": "0ac27d86-1cd5-42e6-9f0f-4b44cc0abe53",
     "title": "createBody",
     "content": "Type XBlockExpression Multiplicity 0..1",
-    "timestamp": 1776333274113
+    "timestamp": 1776333502506
   },
   "references/eClassifiers/XReference/references/eStructuralFeatures/container/index.html": {
     "path": "XReference/Attributes/container",
-    "link-uuid": "edd9878b-1e90-4376-9f32-bc3945763c0d",
+    "link-uuid": "8369d1ed-1dbd-4ece-880b-63cf804ee513",
     "title": "container",
     "content": "Type EBoolean Multiplicity 0..1",
-    "timestamp": 1776333274445
+    "timestamp": 1776333502866
   },
   "references/eClassifiers/XOperation/references/eStructuralFeatures/body/index.html": {
     "path": "XOperation/References/body",
-    "link-uuid": "f4df0e18-e9b5-4209-ac08-25ee131d591e",
+    "link-uuid": "5313998e-cd72-4e6d-aec3-39cc966ef77c",
     "title": "body",
     "content": "Type XBlockExpression Multiplicity 0..1",
-    "timestamp": 1776333274353
+    "timestamp": 1776333502776
   },
   "references/eClassifiers/XClassifier/index.html": {
-    "link-uuid": "06478956-d2cb-468f-bc2d-f4c046a7af7a",
+    "link-uuid": "dd0bbf1d-525f-42ce-a03a-10929354c385",
     "title": "XClassifier",
     "content": "Diagram ",
-    "timestamp": 1776333274069
+    "timestamp": 1776333502456
   },
   "references/eClassifiers/XReference/references/eStructuralFeatures/resolveProxies/index.html": {
     "path": "XReference/Attributes/resolveProxies",
-    "link-uuid": "02d5c3bd-2288-46c2-8d23-8ba497fe3731",
+    "link-uuid": "e644e123-d493-403f-9c44-c59db3b0326b",
     "title": "resolveProxies",
     "content": "Type EBoolean Multiplicity 0..1",
-    "timestamp": 1776333274456
+    "timestamp": 1776333502877
   },
   "references/eClassifiers/XEnumLiteral/index.html": {
-    "link-uuid": "636e7eed-d38f-43c2-b165-1d462b9a754d",
+    "link-uuid": "bce71ee9-6af2-4758-81f6-1a8ae8522f4b",
     "title": "XEnumLiteral",
     "content": "Diagram ",
-    "timestamp": 1776333274170
+    "timestamp": 1776333502568
   },
   "references/eClassifiers/XOperation/references/eStructuralFeatures/exceptions/index.html": {
     "path": "XOperation/References/exceptions",
-    "link-uuid": "12f068f7-1f6e-488b-b120-91b0272d2b15",
+    "link-uuid": "d1b0e7c7-7100-4f78-bd8f-5780226d555b",
     "title": "exceptions",
     "content": "Type XGenericType Multiplicity 0..*",
-    "timestamp": 1776333274355
+    "timestamp": 1776333502778
   },
   "references/eClassifiers/XClassifier/inheritance.html": {
     "path": "XClassifier/Inheritance",
-    "link-uuid": "270dcd14-4c4b-4e3a-af31-8cc653bbd15c",
+    "link-uuid": "735f3951-46cd-4a08-88ab-035a92669c17",
     "title": "Inheritance",
     "content": "Supertypes Subtypes  ",
-    "timestamp": 1776333274072
+    "timestamp": 1776333502459
   },
   "references/eClassifiers/XStringToStringMapEntry/index.html": {
-    "link-uuid": "fc459408-3bb7-45bd-8cf5-db367d29d968",
+    "link-uuid": "07634525-b16c-402b-94fc-3f5b96287725",
     "title": "XStringToStringMapEntry",
     "content": "Diagram ",
-    "timestamp": 1776333274472
+    "timestamp": 1776333502895
   },
   "references/eClassifiers/XClass/references/eStructuralFeatures/interface/index.html": {
     "path": "XClass/Attributes/interface",
-    "link-uuid": "26fd4c53-7e8a-4bcf-b1aa-2363040720cf",
+    "link-uuid": "ce54c35e-579d-4eb7-911c-f65182f53953",
     "title": "interface",
     "content": "Type EBoolean Multiplicity 0..1",
-    "timestamp": 1776333274040
+    "timestamp": 1776333502424
   },
   "references/eClassifiers/XNamedElement/references/eStructuralFeatures/name/index.html": {
     "path": "XNamedElement/Attributes/name",
-    "link-uuid": "8a0bb565-c102-41b8-8a4f-4f996763760b",
+    "link-uuid": "5ea1e187-49a3-47d2-b770-242fdc3eab5b",
     "title": "name",
     "content": "Type EString Multiplicity 0..1",
-    "timestamp": 1776333274327
+    "timestamp": 1776333502749
   },
   "references/eClassifiers/XModelElement/inheritance.html": {
     "path": "XModelElement/Inheritance",
-    "link-uuid": "7dd0288b-b423-4301-a4d4-8dcb1fea47d9",
+    "link-uuid": "4320f769-12c1-466e-a05f-9685691a11f8",
     "title": "Inheritance",
     "content": "Subtypes ",
-    "timestamp": 1776333274295
+    "timestamp": 1776333502717
   },
   "references/eClassifiers/XParameter/inheritance.html": {
     "path": "XParameter/Inheritance",
-    "link-uuid": "cd130884-4b02-49a8-b921-2a8f843637dd",
+    "link-uuid": "c2a0ecbe-420b-471a-84af-67abf3db521a",
     "title": "Inheritance",
     "content": "Supertypes ",
-    "timestamp": 1776333274414
+    "timestamp": 1776333502835
   },
   "references/eClassifiers/XTypedElement/index.html": {
-    "link-uuid": "4645944b-3680-4468-b5f2-f66256e26975",
+    "link-uuid": "b515d5ce-0535-40d5-a4ae-638a7786f3b9",
     "title": "XTypedElement",
     "content": "Diagram ",
-    "timestamp": 1776333274534
+    "timestamp": 1776333502963
   },
   "references/eClassifiers/XImportDirective/references/eStructuralFeatures/package/index.html": {
     "path": "XImportDirective/References/package",
-    "link-uuid": "4d0298a1-710d-40d6-9976-89344642ec69",
+    "link-uuid": "43614f1e-09f8-4102-a6c4-0d9e20f24a08",
     "title": "package",
     "content": "Type XPackage Multiplicity 0..1",
-    "timestamp": 1776333274248
+    "timestamp": 1776333502666
   },
   "references/eClassifiers/XTypedElement/references/eStructuralFeatures/multiplicity/index.html": {
     "path": "XTypedElement/Attributes/multiplicity",
-    "link-uuid": "4a7efba1-fc3d-4932-9411-11c4eeec7a43",
+    "link-uuid": "a895e6da-60df-446f-a7b7-78a83575c1ac",
     "title": "multiplicity",
     "content": "Type XMultiplicity Multiplicity 0..1",
-    "timestamp": 1776333274539
+    "timestamp": 1776333502967
   },
   "references/eClassifiers/XClass/references/eStructuralFeatures/superTypes/index.html": {
     "path": "XClass/References/superTypes",
-    "link-uuid": "3ccf512f-56d3-468f-a382-6a27e2878589",
+    "link-uuid": "e7780be9-e523-4644-a23b-be0b026d6a33",
     "title": "superTypes",
     "content": "Type XGenericType Multiplicity 0..*",
-    "timestamp": 1776333274046
+    "timestamp": 1776333502430
   },
   "references/eClassifiers/XStructuralFeature/references/eStructuralFeatures/derived/index.html": {
     "path": "XStructuralFeature/Attributes/derived",
-    "link-uuid": "2fc0cc33-3fa7-4d8d-a7ef-1e6fe37bed2f",
+    "link-uuid": "4934efe2-d892-4013-9dd8-5a80833c68bb",
     "title": "derived",
     "content": "Type EBoolean Multiplicity 0..1",
-    "timestamp": 1776333274499
+    "timestamp": 1776333502924
   },
   "references/eClassifiers/XImportDirective/references/eStructuralFeatures/importedObject/index.html": {
     "path": "XImportDirective/References/importedObject",
-    "link-uuid": "08beeab1-585f-4f09-b917-c89f67e361e0",
+    "link-uuid": "7aa9f8b8-1a57-4cda-9648-5efe15ccc176",
     "title": "importedObject",
     "content": "Type EObject Multiplicity 0..1",
-    "timestamp": 1776333274246
+    "timestamp": 1776333502662
   },
   "references/eClassifiers/XAnnotationDirective/references/eStructuralFeatures/sourceURI/index.html": {
     "path": "XAnnotationDirective/Attributes/sourceURI",
-    "link-uuid": "e468853a-4fae-4368-bb1e-ae8ccd362c00",
+    "link-uuid": "c8b305b8-caf9-48e2-93fe-5f3b925450f8",
     "title": "sourceURI",
     "content": "Type EString Multiplicity 0..1",
-    "timestamp": 1776333273971
+    "timestamp": 1776333502348
   },
   "references/eClassifiers/XImportDirective/references/eStructuralFeatures/importedNamespace/index.html": {
     "path": "XImportDirective/Attributes/importedNamespace",
-    "link-uuid": "a43c0a6a-5ac9-4729-8ae2-8ab7c31e2d5b",
+    "link-uuid": "36994b5e-41d2-49d8-9e2c-07ad57bcf54c",
     "title": "importedNamespace",
     "content": "Type EString Multiplicity 0..1",
-    "timestamp": 1776333274243
+    "timestamp": 1776333502659
   },
   "references/eClassifiers/XReference/references/eStructuralFeatures/containment/index.html": {
     "path": "XReference/Attributes/containment",
-    "link-uuid": "547a4888-aedd-4541-b986-08f6fe5e5454",
+    "link-uuid": "7c8b3554-5c3e-4c52-b57d-3bbf3f89fb48",
     "title": "containment",
     "content": "Type EBoolean Multiplicity 0..1",
-    "timestamp": 1776333274447
+    "timestamp": 1776333502868
   },
   "references/eClassifiers/XReference/inheritance.html": {
     "path": "XReference/Inheritance",
-    "link-uuid": "2dd7bb4d-fe1a-4dbc-8d54-04391cbff94a",
+    "link-uuid": "05ce406d-cbb3-4ce1-95ca-1d69f2a478b9",
     "title": "Inheritance",
     "content": "Supertypes ",
-    "timestamp": 1776333274440
+    "timestamp": 1776333502861
   },
   "references/eClassifiers/XClassifier/references/eStructuralFeatures/instanceType/index.html": {
     "path": "XClassifier/References/instanceType",
-    "link-uuid": "7aeef06b-f140-4910-a4cb-4600fea165bf",
+    "link-uuid": "5a8ba908-70c8-4181-9df3-b610d9e19289",
     "title": "instanceType",
     "content": "Type JvmTypeReference Multiplicity 0..1",
-    "timestamp": 1776333274075
+    "timestamp": 1776333502462
   },
   "references/eClassifiers/XGenericType/references/eStructuralFeatures/lowerBound/index.html": {
     "path": "XGenericType/References/lowerBound",
-    "link-uuid": "c4449051-7067-465a-a6f2-74c85d66a5b1",
+    "link-uuid": "909db4ab-25cb-47ef-972d-1f39162ab2d7",
     "title": "lowerBound",
     "content": "Type XGenericType Multiplicity 0..1",
-    "timestamp": 1776333274207
+    "timestamp": 1776333502613
   },
   "references/eClassifiers/XParameter/index.html": {
-    "link-uuid": "fa8b2ea5-f772-4943-bf9d-3c7065a77bcf",
+    "link-uuid": "8627d9ef-bcce-4ae0-878d-df51574353ad",
     "title": "XParameter",
     "content": "Diagram ",
-    "timestamp": 1776333274412
+    "timestamp": 1776333502832
   },
   "references/eClassifiers/XAnnotation/inheritance.html": {
     "path": "XAnnotation/Inheritance",
-    "link-uuid": "999e7996-d6c5-4f0c-a120-a0625161e44a",
+    "link-uuid": "ec8b8112-ef31-452c-80e6-d517f3391cb5",
     "title": "Inheritance",
     "content": "Supertypes ",
-    "timestamp": 1776333273921
+    "timestamp": 1776333502280
   },
   "references/eClassifiers/XPackage/references/eStructuralFeatures/annotationDirectives/index.html": {
     "path": "XPackage/References/annotationDirectives",
-    "link-uuid": "36363295-5f5e-42af-b50f-200340d7b788",
+    "link-uuid": "96c0a223-d73b-471f-9f0a-e8aebf5b304d",
     "title": "annotationDirectives",
     "content": "Type XAnnotationDirective Multiplicity 0..*",
-    "timestamp": 1776333274389
+    "timestamp": 1776333502808
   },
   "references/eClassifiers/XStructuralFeature/inheritance.html": {
     "path": "XStructuralFeature/Inheritance",
-    "link-uuid": "67af2853-84db-4ae8-9b9b-0ce3b14a3a98",
+    "link-uuid": "cec9cc1d-129d-4e84-85a0-c9d5f35acbb8",
     "title": "Inheritance",
     "content": "Supertypes Subtypes  ",
-    "timestamp": 1776333274497
+    "timestamp": 1776333502922
   },
   "references/eClassifiers/XAnnotationDirective/index.html": {
-    "link-uuid": "05ce0b5b-269a-42e1-99ea-af4498a98177",
+    "link-uuid": "0d4b0ab0-08f1-4333-9d08-f230318f31b2",
     "title": "XAnnotationDirective",
     "content": "Diagram ",
-    "timestamp": 1776333273958
+    "timestamp": 1776333502335
   },
   "references/eClassifiers/XAnnotation/references/eStructuralFeatures/details/index.html": {
     "path": "XAnnotation/References/details",
-    "link-uuid": "ff75c374-99e4-4461-a8f0-629a4655f7fd",
+    "link-uuid": "aca5901f-5088-4565-8c4c-f40444948023",
     "title": "details",
     "content": "Type XStringToStringMapEntry Multiplicity 0..*",
-    "timestamp": 1776333273928
+    "timestamp": 1776333502289
   },
   "references/eClassifiers/XAnnotationDirective/inheritance.html": {
     "path": "XAnnotationDirective/Inheritance",
-    "link-uuid": "0cfbcfcb-5d27-4b9a-9edc-480be233dba5",
+    "link-uuid": "e19e203c-9628-4210-afed-5f71b8f2d61a",
     "title": "Inheritance",
     "content": "Supertypes ",
-    "timestamp": 1776333273961
+    "timestamp": 1776333502339
   },
   "references/eClassifiers/XAttribute/inheritance.html": {
     "path": "XAttribute/Inheritance",
-    "link-uuid": "874ac639-1bb6-4574-973e-cdffc2599f15",
+    "link-uuid": "4dad4096-1f6d-4c27-bd20-2e50014c3987",
     "title": "Inheritance",
     "content": "Supertypes ",
-    "timestamp": 1776333273996
+    "timestamp": 1776333502376
   },
   "references/eClassifiers/XAttribute/references/eStructuralFeatures/iD/index.html": {
     "path": "XAttribute/Attributes/iD",
-    "link-uuid": "4921ae27-d5a2-4682-8fd6-3ffa461d4f95",
+    "link-uuid": "4e471aef-4ce5-47a7-b8b7-e4390b98066b",
     "title": "iD",
     "content": "Type EBoolean Multiplicity 0..1",
-    "timestamp": 1776333274006
+    "timestamp": 1776333502386
   },
   "references/eClassifiers/XGenericType/references/eStructuralFeatures/typeArguments/index.html": {
     "path": "XGenericType/References/typeArguments",
-    "link-uuid": "a8ddcb71-92c5-4b38-8fe9-505f327101b4",
+    "link-uuid": "e29f3f0e-62a5-4f8f-862d-8ae97432c90b",
     "title": "typeArguments",
     "content": "Type XGenericType Multiplicity 0..*",
-    "timestamp": 1776333274212
+    "timestamp": 1776333502619
   },
   "references/eClassifiers/XAnnotation/references/eStructuralFeatures/source/index.html": {
     "path": "XAnnotation/References/source",
-    "link-uuid": "fde92d27-a43f-4be5-b6a9-49b83a318eb1",
+    "link-uuid": "027fb625-9b35-41e4-9ec2-fb1d8404fdd5",
     "title": "source",
     "content": "Type XAnnotationDirective Multiplicity 0..1",
-    "timestamp": 1776333273934
+    "timestamp": 1776333502295
   },
   "references/eClassifiers/XPackage/index.html": {
-    "link-uuid": "f1bbf9dc-22fb-4f4d-9be9-9c5d2af1ae90",
+    "link-uuid": "667b656f-0ca2-45e8-8313-81c9c5492823",
     "title": "XPackage",
     "content": "Diagram ",
-    "timestamp": 1776333274378
+    "timestamp": 1776333502801
   },
   "references/eClassifiers/XPackage/references/eStructuralFeatures/importDirectives/index.html": {
     "path": "XPackage/References/importDirectives",
-    "link-uuid": "6aa91399-b27b-452a-b846-0bf07ebb534c",
+    "link-uuid": "d79097b3-716c-4298-937f-60425ceb4e83",
     "title": "importDirectives",
     "content": "Type XImportDirective Multiplicity 0..*",
-    "timestamp": 1776333274394
+    "timestamp": 1776333502813
   },
   "references/eClassifiers/XStringToStringMapEntry/references/eStructuralFeatures/value/index.html": {
     "path": "XStringToStringMapEntry/Attributes/value",
-    "link-uuid": "f81f8f22-303e-4cbe-b700-492ce00b7ff9",
+    "link-uuid": "12134057-9d48-4419-9481-20a29b3ed181",
     "title": "value",
     "content": "Type EString Multiplicity 0..1",
-    "timestamp": 1776333274478
+    "timestamp": 1776333502901
   },
   "references/eClassifiers/XTypeParameter/inheritance.html": {
     "path": "XTypeParameter/Inheritance",
-    "link-uuid": "58ef8f87-afab-44cf-8bfe-e61236da8807",
+    "link-uuid": "81174440-07ff-4b84-bb38-3443e47fade4",
     "title": "Inheritance",
     "content": "Supertypes ",
-    "timestamp": 1776333274565
+    "timestamp": 1776333502995
   },
   "references/eClassifiers/XMember/index.html": {
-    "link-uuid": "be1ca979-9c96-463a-af93-e2c02ad292d6",
+    "link-uuid": "cdb3c06f-0536-43c0-88f5-4d28d3ffd551",
     "title": "XMember",
     "content": "Diagram ",
-    "timestamp": 1776333274271
+    "timestamp": 1776333502691
   },
   "references/eClassifiers/XStructuralFeature/references/eStructuralFeatures/readonly/index.html": {
     "path": "XStructuralFeature/Attributes/readonly",
-    "link-uuid": "28f3f0a2-9ee5-409b-b9f9-4a559ff50263",
+    "link-uuid": "3e92b407-c601-42cb-aa79-ca23ea42e1d3",
     "title": "readonly",
     "content": "Type EBoolean Multiplicity 0..1",
-    "timestamp": 1776333274506
+    "timestamp": 1776333502931
   },
   "references/eClassifiers/XTypedElement/references/eStructuralFeatures/type/index.html": {
     "path": "XTypedElement/References/type",
-    "link-uuid": "dddd4269-d863-4c49-afe8-b49669e85cbc",
+    "link-uuid": "53f82a48-26db-4b23-893d-cabc78bf6ca9",
     "title": "type",
     "content": "Type XGenericType Multiplicity 0..1",
-    "timestamp": 1776333274541
+    "timestamp": 1776333502970
   },
   "references/eClassifiers/XGenericType/references/eStructuralFeatures/type/index.html": {
     "path": "XGenericType/References/type",
-    "link-uuid": "5c3bc346-e29f-4eea-ba59-76df4e906172",
+    "link-uuid": "172d7f10-a03f-406e-ba32-46e692d0a1b6",
     "title": "type",
     "content": "Type GenBase Multiplicity 0..1",
-    "timestamp": 1776333274210
+    "timestamp": 1776333502616
   },
   "references/eClassifiers/XMember/inheritance.html": {
     "path": "XMember/Inheritance",
-    "link-uuid": "3cb750ed-f19c-4cee-a72a-db112f27471d",
+    "link-uuid": "c41dd971-5cba-48ac-b1e7-da6a4a4ddc9c",
     "title": "Inheritance",
     "content": "Supertypes Subtypes  ",
-    "timestamp": 1776333274274
+    "timestamp": 1776333502694
   },
   "references/eClassifiers/XImportDirective/inheritance.html": {
     "path": "XImportDirective/Inheritance",
-    "link-uuid": "1ce1361f-f162-4bbf-8034-77057890f9c9",
+    "link-uuid": "9ec18cf2-9e68-4803-91d5-ae6416e25036",
     "title": "Inheritance",
     "content": "Supertypes ",
-    "timestamp": 1776333274238
+    "timestamp": 1776333502653
   },
   "references/eClassifiers/XClass/inheritance.html": {
     "path": "XClass/Inheritance",
-    "link-uuid": "e66c768b-022e-45b5-9e91-8e86e5b84570",
+    "link-uuid": "5724391c-024d-4750-b6ab-0755135e73b9",
     "title": "Inheritance",
     "content": "Supertypes ",
-    "timestamp": 1776333274031
+    "timestamp": 1776333502414
   },
   "references/eClassifiers/XEnum/inheritance.html": {
     "path": "XEnum/Inheritance",
-    "link-uuid": "05837d24-b232-49e5-893d-e028eba0d1ec",
+    "link-uuid": "708cae5f-5ff7-46c8-bab9-8b51e481f503",
     "title": "Inheritance",
     "content": "Supertypes ",
-    "timestamp": 1776333274143
+    "timestamp": 1776333502533
   },
   "references/eClassifiers/XModelElement/references/eStructuralFeatures/annotations/index.html": {
     "path": "XModelElement/References/annotations",
-    "link-uuid": "af78c6c9-45f5-4e65-a95f-bfdebe3e5d6c",
+    "link-uuid": "fa6ce01e-bbe2-434c-8d4d-e1ce4a57ea17",
     "title": "annotations",
     "content": "Type XAnnotation Multiplicity 0..*",
-    "timestamp": 1776333274298
+    "timestamp": 1776333502720
   },
   "references/eClassifiers/XTypeParameter/index.html": {
-    "link-uuid": "4b58bce4-0ec9-435e-8fa1-ec716d465eab",
+    "link-uuid": "de047c34-dba0-4f35-9773-5b1f73d0f977",
     "title": "XTypeParameter",
     "content": "Diagram ",
-    "timestamp": 1776333274563
+    "timestamp": 1776333502993
   },
   "references/eClassifiers/XEnumLiteral/references/eStructuralFeatures/value/index.html": {
     "path": "XEnumLiteral/Attributes/value",
-    "link-uuid": "a6ed6234-cc6f-4ef5-aa8d-045be5bed1c3",
+    "link-uuid": "fba7f9f2-4bb5-4741-98b1-2be9adbfad6f",
     "title": "value",
     "content": "Type EInt Multiplicity 0..1",
-    "timestamp": 1776333274183
+    "timestamp": 1776333502584
   },
   "references/eClassifiers/XStructuralFeature/references/eStructuralFeatures/setBody/index.html": {
     "path": "XStructuralFeature/References/setBody",
-    "link-uuid": "f6fd6812-431d-4c0d-82ed-63bf043ba229",
+    "link-uuid": "8255cc9d-2178-488b-9e56-ef81dd06ee4c",
     "title": "setBody",
     "content": "Type XBlockExpression Multiplicity 0..1",
-    "timestamp": 1776333274508
+    "timestamp": 1776333502934
   },
   "references/eClassifiers/XClass/references/eStructuralFeatures/abstract/index.html": {
     "path": "XClass/Attributes/abstract",
-    "link-uuid": "7243a535-ece2-420c-a921-6773ec44a58a",
+    "link-uuid": "8a5d1997-b2da-409e-9d63-37d0afe82dfc",
     "title": "abstract",
     "content": "Type EBoolean Multiplicity 0..1",
-    "timestamp": 1776333274037
+    "timestamp": 1776333502420
   },
   "index.html": {
-    "link-uuid": "b9dde366-0863-409d-bdee-f02acfd6a87c",
+    "link-uuid": "b7ea88c4-5091-42fc-be7a-78105b7804ef",
     "title": "Xcore Model",
     "content": " XAttribute XClass XParameter XClassifier XNamedElement XEnum XAnnotation XReference XPackage package classifiers XAnnotationDirective XGenericType upperBound typeArguments lowerBound superTypes XModelElement modelElement annotations XStructuralFeature XMultiplicity XMember members containingClass XStringToStringMapEntry details XImportDirective XTypedElement type XOperation exceptions parameters operation XDataType XEnumLiteral literals enum XTypeParameter bounds typeParameters typeParameters source package importDirectives package annotationDirectives Xcore Model",
-    "timestamp": 1776333273899
+    "timestamp": 1776333502256
   },
   "references/eClassifiers/XGenericType/references/eStructuralFeatures/upperBound/index.html": {
     "path": "XGenericType/References/upperBound",
-    "link-uuid": "86f1e859-29d1-45e5-872f-c874752696da",
+    "link-uuid": "ec9516b7-f047-4175-a447-70234fd10b76",
     "title": "upperBound",
     "content": "Type XGenericType Multiplicity 0..1",
-    "timestamp": 1776333274215
+    "timestamp": 1776333502622
   },
   "references/eClassifiers/XReference/index.html": {
-    "link-uuid": "f1aa769e-9f9e-48c2-8174-0dd3c98a0074",
+    "link-uuid": "5a430b7e-aea4-48dd-835b-227b6cb1fb03",
     "title": "XReference",
     "content": "Diagram ",
-    "timestamp": 1776333274438
+    "timestamp": 1776333502858
   },
   "references/eClassifiers/XDataType/inheritance.html": {
     "path": "XDataType/Inheritance",
-    "link-uuid": "2b07cff2-87ae-4e9c-8892-cb5b77bba998",
+    "link-uuid": "604ac8a7-61f1-4ffb-bcfd-8122f70845b4",
     "title": "Inheritance",
     "content": "Supertypes Subtypes  ",
-    "timestamp": 1776333274106
+    "timestamp": 1776333502496
   },
   "references/eClassifiers/XEnum/index.html": {
-    "link-uuid": "000c37fb-a015-44a5-a7b4-16a4fb57973c",
+    "link-uuid": "996746b8-6ea7-4afb-965d-b351b8809ad4",
     "title": "XEnum",
     "content": "Diagram ",
-    "timestamp": 1776333274140
+    "timestamp": 1776333502530
   },
   "references/eClassifiers/XReference/references/eStructuralFeatures/opposite/index.html": {
     "path": "XReference/References/opposite",
-    "link-uuid": "a94d002d-0914-47c1-9dd2-c48713a2c43d",
+    "link-uuid": "e962d8ff-4d57-48d7-8be5-386307093a61",
     "title": "opposite",
     "content": "Type GenFeature Multiplicity 0..1",
-    "timestamp": 1776333274454
+    "timestamp": 1776333502875
   },
   "references/eClassifiers/XEnumLiteral/references/eStructuralFeatures/enum/index.html": {
     "path": "XEnumLiteral/References/enum",
-    "link-uuid": "39d5b786-afb8-4e1e-8053-a25172e19ae8",
+    "link-uuid": "aa0ddb0c-55a5-4317-8fdc-004c00c0a3f3",
     "title": "enum",
     "content": "Type XEnum Multiplicity 0..1",
-    "timestamp": 1776333274178
+    "timestamp": 1776333502576
   },
   "references/eClassifiers/XAttribute/index.html": {
-    "link-uuid": "9d0f340c-281d-43df-b59a-42bb03325572",
+    "link-uuid": "29168686-d568-4108-8fee-976a360b9e44",
     "title": "XAttribute",
     "content": "Diagram ",
-    "timestamp": 1776333273993
+    "timestamp": 1776333502373
   },
   "references/eClassifiers/XTypedElement/inheritance.html": {
     "path": "XTypedElement/Inheritance",
-    "link-uuid": "091682d4-3c3e-4c53-9dce-9c4a2fc99859",
+    "link-uuid": "0267f11e-de5e-45df-a993-35d2703328f9",
     "title": "Inheritance",
     "content": "Supertypes Subtypes  ",
-    "timestamp": 1776333274536
+    "timestamp": 1776333502965
   },
   "references/eClassifiers/XPackage/references/eStructuralFeatures/classifiers/index.html": {
     "path": "XPackage/References/classifiers",
-    "link-uuid": "5748c93b-3f5c-41bb-81ad-432dda80ffee",
+    "link-uuid": "26e013b5-fd54-4527-bece-e3fbd5684847",
     "title": "classifiers",
     "content": "Type XClassifier Multiplicity 0..*",
-    "timestamp": 1776333274392
+    "timestamp": 1776333502812
   },
   "references/eClassifiers/XReference/references/eStructuralFeatures/local/index.html": {
     "path": "XReference/Attributes/local",
-    "link-uuid": "ecdde277-85f0-4f9a-9527-5adf80c1c172",
+    "link-uuid": "720bf7f3-7e3b-48aa-aa41-b589027105c5",
     "title": "local",
     "content": "Type EBoolean Multiplicity 0..1",
-    "timestamp": 1776333274451
+    "timestamp": 1776333502873
   },
   "references/eClassifiers/XMember/references/eStructuralFeatures/containingClass/index.html": {
     "path": "XMember/References/containingClass",
-    "link-uuid": "8bfe77a3-a1c9-4b91-8856-480336fb478e",
+    "link-uuid": "39003664-4154-4a9b-9f84-63f5f1487cf1",
     "title": "containingClass",
     "content": "Type XClass Multiplicity 0..1",
-    "timestamp": 1776333274276
+    "timestamp": 1776333502697
   },
   "references/eClassifiers/XParameter/references/eStructuralFeatures/operation/index.html": {
     "path": "XParameter/References/operation",
-    "link-uuid": "b826cfee-312b-4ece-8817-d9689faf0c36",
+    "link-uuid": "778f9af0-5a45-400f-8d3f-0163b3485ef1",
     "title": "operation",
     "content": "Type XOperation Multiplicity 0..1",
-    "timestamp": 1776333274419
+    "timestamp": 1776333502839
   },
   "references/eClassifiers/XTypeParameter/references/eStructuralFeatures/bounds/index.html": {
     "path": "XTypeParameter/References/bounds",
-    "link-uuid": "2d834125-5ff4-4ae7-a6c4-6df2db91d75b",
+    "link-uuid": "296eb715-2444-4b97-91e0-d14a7f6e5c73",
     "title": "bounds",
     "content": "Type XGenericType Multiplicity 0..*",
-    "timestamp": 1776333274570
+    "timestamp": 1776333503000
   },
   "references/eClassifiers/XStructuralFeature/references/eStructuralFeatures/transient/index.html": {
     "path": "XStructuralFeature/Attributes/transient",
-    "link-uuid": "930dd12a-abf4-49ac-9595-8158fe376a7f",
+    "link-uuid": "2d3f7eeb-e356-4275-9326-1d75f0e20d8d",
     "title": "transient",
     "content": "Type EBoolean Multiplicity 0..1",
-    "timestamp": 1776333274510
+    "timestamp": 1776333502936
   },
   "references/eClassifiers/XEnumLiteral/references/eStructuralFeatures/literal/index.html": {
     "path": "XEnumLiteral/Attributes/literal",
-    "link-uuid": "0a0c7306-a56b-4e1b-979a-3407ef78ca45",
+    "link-uuid": "7edaba0f-81c2-4462-9893-ef79f16c3e78",
     "title": "literal",
     "content": "Type EString Multiplicity 0..1",
-    "timestamp": 1776333274180
+    "timestamp": 1776333502579
   },
   "references/eClassifiers/XStructuralFeature/index.html": {
-    "link-uuid": "1a6ca50c-b8b9-4a02-bdd7-c288a7e27a12",
+    "link-uuid": "b102af31-0d9a-4c56-b24d-d70481675503",
     "title": "XStructuralFeature",
     "content": "Diagram ",
-    "timestamp": 1776333274495
+    "timestamp": 1776333502919
   },
   "references/eClassifiers/XStructuralFeature/references/eStructuralFeatures/volatile/index.html": {
     "path": "XStructuralFeature/Attributes/volatile",
-    "link-uuid": "96ff2374-7cf2-4155-9129-197342255cdc",
+    "link-uuid": "931a083c-a0d3-4dd0-b824-7c4a948e9578",
     "title": "volatile",
     "content": "Type EBoolean Multiplicity 0..1",
-    "timestamp": 1776333274517
+    "timestamp": 1776333502944
   },
   "references/eClassifiers/XClass/index.html": {
-    "link-uuid": "b35c8a4f-f422-4a0f-afb1-a3a6025b3aec",
+    "link-uuid": "7ae43605-d30e-4f2f-8992-90d313b25189",
     "title": "XClass",
     "content": "Diagram ",
-    "timestamp": 1776333274028
+    "timestamp": 1776333502411
   },
   "references/eClassifiers/XClassifier/references/eStructuralFeatures/typeParameters/index.html": {
     "path": "XClassifier/References/typeParameters",
-    "link-uuid": "5d9bd725-24cd-48b3-b1bb-14969e29fd37",
+    "link-uuid": "7daeb3bb-3a26-470d-b641-a1ecf6efc6b3",
     "title": "typeParameters",
     "content": "Type XTypeParameter Multiplicity 0..*",
-    "timestamp": 1776333274081
+    "timestamp": 1776333502469
   },
   "references/eClassifiers/XClassifier/references/eStructuralFeatures/package/index.html": {
     "path": "XClassifier/References/package",
-    "link-uuid": "307959cb-290b-44a9-970e-12f4301cea85",
+    "link-uuid": "b63de02d-b131-434b-8c25-ee814b8e6534",
     "title": "package",
     "content": "Type XPackage Multiplicity 0..1",
-    "timestamp": 1776333274078
+    "timestamp": 1776333502466
   },
   "references/eClassifiers/XAnnotation/references/eStructuralFeatures/modelElement/index.html": {
     "path": "XAnnotation/References/modelElement",
-    "link-uuid": "bff9c3d3-666e-4420-b42a-420d55b307d0",
+    "link-uuid": "518ef85c-bc97-469a-a3e3-d25337283e23",
     "title": "modelElement",
     "content": "Type XModelElement Multiplicity 0..1",
-    "timestamp": 1776333273931
+    "timestamp": 1776333502292
   },
   "references/eClassifiers/XClass/references/eStructuralFeatures/members/index.html": {
     "path": "XClass/References/members",
-    "link-uuid": "66269f55-13df-43cd-bfb1-f33715cf5f1f",
+    "link-uuid": "054cc1c5-e46c-4b78-bba2-8f8666b48a64",
     "title": "members",
     "content": "Type XMember Multiplicity 0..*",
-    "timestamp": 1776333274043
+    "timestamp": 1776333502427
   },
   "references/eClassifiers/XStructuralFeature/references/eStructuralFeatures/unsettable/index.html": {
     "path": "XStructuralFeature/Attributes/unsettable",
-    "link-uuid": "750767c3-8a16-42dc-a2c9-2a8519da986f",
+    "link-uuid": "7a53e4af-9fa0-40ae-97fd-ecf601989896",
     "title": "unsettable",
     "content": "Type EBoolean Multiplicity 0..1",
-    "timestamp": 1776333274515
+    "timestamp": 1776333502942
   },
   "references/eClassifiers/XModelElement/index.html": {
-    "link-uuid": "06ccd410-26b8-4898-8ebd-a393cff7d7df",
+    "link-uuid": "f05a6126-b514-4704-bdb0-046edddfa00f",
     "title": "XModelElement",
     "content": "Diagram ",
-    "timestamp": 1776333274292
+    "timestamp": 1776333502714
   },
   "references/eClassifiers/XNamedElement/index.html": {
-    "link-uuid": "f42368f7-8df1-423d-962c-79e8bfc86951",
+    "link-uuid": "adaf8d59-a7b7-466f-b4dd-2bb57e04067f",
     "title": "XNamedElement",
     "content": "Diagram ",
-    "timestamp": 1776333274322
+    "timestamp": 1776333502744
   },
   "references/eClassifiers/XStructuralFeature/references/eStructuralFeatures/isSetBody/index.html": {
     "path": "XStructuralFeature/References/isSetBody",
-    "link-uuid": "8e205475-e710-468e-84c3-c4916e7ed32d",
+    "link-uuid": "66a9ac40-a975-4add-90fa-ad1517e74ffe",
     "title": "isSetBody",
     "content": "Type XBlockExpression Multiplicity 0..1",
-    "timestamp": 1776333274504
+    "timestamp": 1776333502929
   },
   "references/eClassifiers/XTypedElement/references/eStructuralFeatures/unordered/index.html": {
     "path": "XTypedElement/Attributes/unordered",
-    "link-uuid": "9a928cc1-b6b8-4762-81b5-2301cbce8550",
+    "link-uuid": "635474fd-acea-4b15-8edf-5824ba9bffc5",
     "title": "unordered",
     "content": "Type EBoolean Multiplicity 0..1",
-    "timestamp": 1776333274545
+    "timestamp": 1776333502974
   },
   "references/eClassifiers/XEnum/references/eStructuralFeatures/literals/index.html": {
     "path": "XEnum/References/literals",
-    "link-uuid": "66528a42-c231-47b9-8487-5235a49e2847",
+    "link-uuid": "3f5de463-1434-40e2-8380-8e40262d290e",
     "title": "literals",
     "content": "Type XEnumLiteral Multiplicity 0..*",
-    "timestamp": 1776333274149
+    "timestamp": 1776333502540
   },
   "references/eClassifiers/XPackage/inheritance.html": {
     "path": "XPackage/Inheritance",
-    "link-uuid": "30d006b3-1695-45ea-995d-6d6a394aa32a",
+    "link-uuid": "d0bb13f7-64fc-47fc-8a5e-965ddd14f272",
     "title": "Inheritance",
     "content": "Supertypes ",
-    "timestamp": 1776333274384
+    "timestamp": 1776333502804
   },
   "references/eClassifiers/XStructuralFeature/references/eStructuralFeatures/unsetBody/index.html": {
     "path": "XStructuralFeature/References/unsetBody",
-    "link-uuid": "ed89ec0a-1634-467e-8381-bff1e6da7d70",
+    "link-uuid": "5352385c-959e-46d3-9287-26dff4c19b22",
     "title": "unsetBody",
     "content": "Type XBlockExpression Multiplicity 0..1",
-    "timestamp": 1776333274512
+    "timestamp": 1776333502939
   },
   "references/eClassifiers/XAnnotationDirective/references/eStructuralFeatures/package/index.html": {
     "path": "XAnnotationDirective/References/package",
-    "link-uuid": "8cc419f4-ffae-4978-b81a-f329deecb6b3",
+    "link-uuid": "ada57d53-9f33-444c-9151-b8e46f87b6c7",
     "title": "package",
     "content": "Type XPackage Multiplicity 0..1",
-    "timestamp": 1776333273968
+    "timestamp": 1776333502345
   },
   "references/eClassifiers/XOperation/references/eStructuralFeatures/typeParameters/index.html": {
     "path": "XOperation/References/typeParameters",
-    "link-uuid": "7a7f9214-99e5-493e-b904-bf9d9954ea03",
+    "link-uuid": "65db0811-8bb1-46de-b155-1e9ce85ff393",
     "title": "typeParameters",
     "content": "Type XTypeParameter Multiplicity 0..*",
-    "timestamp": 1776333274359
+    "timestamp": 1776333502782
   },
   "references/eClassifiers/XStringToStringMapEntry/references/eStructuralFeatures/key/index.html": {
     "path": "XStringToStringMapEntry/Attributes/key",
-    "link-uuid": "400916b5-f369-48bf-aad9-5d639af6822d",
+    "link-uuid": "e821b6f5-9109-435b-a990-56868e4908f1",
     "title": "key",
     "content": "Type EString Multiplicity 0..1",
-    "timestamp": 1776333274476
+    "timestamp": 1776333502900
   },
   "references/eClassifiers/XReference/references/eStructuralFeatures/keys/index.html": {
     "path": "XReference/References/keys",
-    "link-uuid": "e91be10f-2c88-4bb6-87ab-d714fab5ce72",
+    "link-uuid": "46d71ad0-d571-4e9c-a8bf-e9f35dfc4d22",
     "title": "keys",
     "content": "Type GenFeature Multiplicity 0..*",
-    "timestamp": 1776333274449
+    "timestamp": 1776333502870
   },
   "references/eClassifiers/XOperation/inheritance.html": {
     "path": "XOperation/Inheritance",
-    "link-uuid": "ff8dd217-7b11-4cbd-bdef-ede4c62df1a4",
+    "link-uuid": "5d23cabc-010d-4099-a419-bf39efd32180",
     "title": "Inheritance",
     "content": "Supertypes ",
-    "timestamp": 1776333274348
+    "timestamp": 1776333502771
   },
   "references/eClassifiers/XDataType/references/eStructuralFeatures/convertBody/index.html": {
     "path": "XDataType/References/convertBody",
-    "link-uuid": "0160bcdd-3ed1-43d2-9388-4697e01d168a",
+    "link-uuid": "35844fdc-a385-4307-864f-7dd5c9925211",
     "title": "convertBody",
     "content": "Type XBlockExpression Multiplicity 0..1",
-    "timestamp": 1776333274111
+    "timestamp": 1776333502503
   },
   "references/eClassifiers/XNamedElement/inheritance.html": {
     "path": "XNamedElement/Inheritance",
-    "link-uuid": "43dc8706-a680-436c-84a8-55dd743780aa",
+    "link-uuid": "88f31027-5629-4584-b490-d4836088531e",
     "title": "Inheritance",
     "content": "Supertypes Subtypes  ",
-    "timestamp": 1776333274324
+    "timestamp": 1776333502747
   },
   "references/eClassifiers/XOperation/index.html": {
-    "link-uuid": "fa02cde5-abf9-4d04-bd69-4ba63b8c9fc6",
+    "link-uuid": "bea150df-7f36-4eba-b262-016b00b8d5ba",
     "title": "XOperation",
     "content": "Diagram ",
-    "timestamp": 1776333274346
+    "timestamp": 1776333502769
   },
   "references/eClassifiers/XAnnotation/index.html": {
-    "link-uuid": "d9aaf5b6-82e0-48ec-acc4-a459bfb50cdc",
+    "link-uuid": "17cbaa6c-5802-474f-81bb-8929f7c340ab",
     "title": "XAnnotation",
     "content": "Diagram ",
-    "timestamp": 1776333273917
+    "timestamp": 1776333502276
   },
   "references/eClassifiers/XGenericType/index.html": {
-    "link-uuid": "8fe62135-61d9-4551-9ca5-4976a3c4d119",
+    "link-uuid": "da5d3bd2-fcd9-48f7-85e1-0044e7002869",
     "title": "XGenericType",
     "content": "Diagram ",
-    "timestamp": 1776333274202
+    "timestamp": 1776333502606
   },
   "references/eClassifiers/XTypedElement/references/eStructuralFeatures/unique/index.html": {
     "path": "XTypedElement/Attributes/unique",
-    "link-uuid": "2cc52533-a654-4dba-bd86-8539bfa22679",
+    "link-uuid": "c37c009e-add4-4e6f-bc20-5cdb5d8cdbc3",
     "title": "unique",
     "content": "Type EBoolean Multiplicity 0..1",
-    "timestamp": 1776333274543
+    "timestamp": 1776333502972
   },
   "references/eClassifiers/XAttribute/references/eStructuralFeatures/defaultValueLiteral/index.html": {
     "path": "XAttribute/Attributes/defaultValueLiteral",
-    "link-uuid": "c18b46b4-b7b5-4494-ab61-270a720d9206",
+    "link-uuid": "a6b48f6a-cf08-4502-8aa3-d532e05c85fc",
     "title": "defaultValueLiteral",
     "content": "Type EString Multiplicity 0..1",
-    "timestamp": 1776333274003
+    "timestamp": 1776333502383
   },
   "references/eClassifiers/XEnumLiteral/inheritance.html": {
     "path": "XEnumLiteral/Inheritance",
-    "link-uuid": "e6fa14b8-2b3d-4682-92d4-615670976259",
+    "link-uuid": "fa62c57a-3d85-433c-8e58-1bc776c46292",
     "title": "Inheritance",
     "content": "Supertypes ",
-    "timestamp": 1776333274173
+    "timestamp": 1776333502570
   },
   "references/eClassifiers/XOperation/references/eStructuralFeatures/parameters/index.html": {
     "path": "XOperation/References/parameters",
-    "link-uuid": "6ddb8820-2098-43e7-b6cb-6bf7b3d6852d",
+    "link-uuid": "6d8418ba-eb11-48a0-bac7-fd32331f0d40",
     "title": "parameters",
     "content": "Type XParameter Multiplicity 0..*",
-    "timestamp": 1776333274358
+    "timestamp": 1776333502780
   },
   "references/eClassifiers/XDataType/references/eStructuralFeatures/serializable/index.html": {
     "path": "XDataType/Attributes/serializable",
-    "link-uuid": "9a9cfd7f-937a-4138-9836-189a98cc6d5b",
+    "link-uuid": "85e00af1-0eee-442e-b505-9b74e2e44cba",
     "title": "serializable",
     "content": "Type EBoolean Multiplicity 0..1",
-    "timestamp": 1776333274116
+    "timestamp": 1776333502509
   },
   "references/eClassifiers/XImportDirective/index.html": {
-    "link-uuid": "3b2ccee0-f0d4-4992-ac66-2db2be607720",
+    "link-uuid": "f97c7460-6e09-4f45-ad54-336b332fc4cf",
     "title": "XImportDirective",
     "content": "Diagram ",
-    "timestamp": 1776333274236
+    "timestamp": 1776333502649
   }
 }
