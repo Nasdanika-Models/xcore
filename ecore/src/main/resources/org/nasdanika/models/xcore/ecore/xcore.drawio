@@ -1,0 +1,420 @@
+<mxfile compressed="false" host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram id="87a34122-a427-4c06-a612-8b0b0b7719eb" name="Xcore Model">
+    <mxGraphModel dx="3346" dy="2771" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object label="XAttribute" link="references/eClassifiers/XAttribute/index.html" id="053e68ee-c506-4202-ac23-4c0d4c59f6b0">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1395.0286572291088" y="395" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="XClass" link="references/eClassifiers/XClass/index.html" id="f76d37d4-13ab-47a8-b0af-2bdb8e032331">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1760.006438694231" y="20.00632708908904" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="XParameter" link="references/eClassifiers/XParameter/index.html" id="41f6966e-9aa0-43a2-ac80-ab525b08f889">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1140.0009766410592" y="119.99799177011187" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="XClassifier" link="references/eClassifiers/XClassifier/index.html" id="bb059e81-1489-4d36-a9f7-3dd4b1e74584">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1760.0045738176975" y="-49.9985604290473" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="a82a4e92-1ab2-4f91-bcec-b26425b8938c" edge="1" parent="1" source="f76d37d4-13ab-47a8-b0af-2bdb8e032331" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="bb059e81-1489-4d36-a9f7-3dd4b1e74584">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="XNamedElement" link="references/eClassifiers/XNamedElement/index.html" id="3a44c875-0731-4a14-a2d8-71d8867ee28a">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1312.5424639961623" y="-160.0010981113486" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="40e7db15-6086-4908-a849-df3c105c52e9" edge="1" parent="1" source="bb059e81-1489-4d36-a9f7-3dd4b1e74584" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="3a44c875-0731-4a14-a2d8-71d8867ee28a">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1820" y="-90" />
+              <mxPoint x="1373" y="-90" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <object label="XEnum" link="references/eClassifiers/XEnum/index.html" id="47de10cd-4ba8-48d6-b472-b102b53477c4">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1939.9999443785132" y="109.99999999999999" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="XAnnotation" link="references/eClassifiers/XAnnotation/index.html" id="300eed3b-def9-4eac-91c5-e5aca9eaa28f">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1148.1616146194865" y="-159.99804420393843" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="XReference" link="references/eClassifiers/XReference/index.html" id="1e653cf1-f9fe-4bde-bc5b-5833156cb74b">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1239.999062510479" y="395" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="XPackage" link="references/eClassifiers/XPackage/index.html" id="fb9267f5-8f7a-4740-a5cc-c434bd488992">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1469.9993555621131" y="-49.998515084026906" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="c3d98389-cca7-4d32-9a8c-e415a049205e" edge="1" parent="1" source="fb9267f5-8f7a-4740-a5cc-c434bd488992" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="3a44c875-0731-4a14-a2d8-71d8867ee28a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object link="references/eClassifiers/XClassifier/references/eStructuralFeatures/package/index.html" id="56cc1534-9f22-4db1-af2f-899d2d28e227">
+          <mxCell edge="1" parent="1" source="bb059e81-1489-4d36-a9f7-3dd4b1e74584" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;endArrow=diamondThin;endFill=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="fb9267f5-8f7a-4740-a5cc-c434bd488992">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1b8364b7-5d07-474d-a580-750da45f923e" parent="56cc1534-9f22-4db1-af2f-899d2d28e227" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[]" value="package" vertex="1">
+          <mxGeometry relative="1" x="0.7" as="geometry">
+            <mxPoint x="5" y="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52248f0b-06ce-4b50-a410-171710fe2604" parent="56cc1534-9f22-4db1-af2f-899d2d28e227" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[]" value="classifiers" vertex="1">
+          <mxGeometry relative="1" x="0.3" as="geometry">
+            <mxPoint x="81" y="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object label="XAnnotationDirective" link="references/eClassifiers/XAnnotationDirective/index.html" id="9aa358a7-e7fe-4b2f-944f-f1db927d24a1">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1020.0031437693208" y="-50.000334742032294" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="02d3af57-73ac-4bf4-a178-5b44f64f00c8" edge="1" parent="1" source="9aa358a7-e7fe-4b2f-944f-f1db927d24a1" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="3a44c875-0731-4a14-a2d8-71d8867ee28a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="XGenericType" link="references/eClassifiers/XGenericType/index.html" id="a29df0cf-4362-497b-976d-52c714eccc3f">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1600.0021185770815" y="220.0002814292352" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="upperBound" link="references/eClassifiers/XGenericType/references/eStructuralFeatures/upperBound/index.html" id="dc5eaf43-85df-4f37-963c-e3f8b83c3dbb">
+          <mxCell edge="1" parent="1" source="a29df0cf-4362-497b-976d-52c714eccc3f" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="a29df0cf-4362-497b-976d-52c714eccc3f">
+            <mxGeometry relative="1" x="0.1847" y="10" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1770" y="228" />
+                <mxPoint x="1770" y="340" />
+                <mxPoint x="1630" y="340" />
+              </Array>
+              <mxPoint x="1950" y="570" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="typeArguments" link="references/eClassifiers/XGenericType/references/eStructuralFeatures/typeArguments/index.html" id="26ab3e10-eadc-480b-a256-10c23ee8b075">
+          <mxCell edge="1" parent="1" source="a29df0cf-4362-497b-976d-52c714eccc3f" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;startArrow=diamondThin;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="a29df0cf-4362-497b-976d-52c714eccc3f">
+            <mxGeometry relative="1" x="0.2" y="10" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1760" y="235" />
+                <mxPoint x="1760" y="310" />
+                <mxPoint x="1660" y="310" />
+              </Array>
+              <mxPoint x="1890" y="620" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="lowerBound" link="references/eClassifiers/XGenericType/references/eStructuralFeatures/lowerBound/index.html" id="4d70bdf0-1ac5-452d-9e94-d89f96f3fb01">
+          <mxCell edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" x="0.2381" y="10" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1750" y="243" />
+                <mxPoint x="1750" y="280" />
+                <mxPoint x="1690" y="280" />
+              </Array>
+              <mxPoint x="1720.002118577082" y="242.5002814292352" as="sourcePoint" />
+              <mxPoint x="1690.002118577082" y="250.0002814292352" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="superTypes" link="references/eClassifiers/XClass/references/eStructuralFeatures/superTypes/index.html" id="53ed2c98-c37a-4729-a6ea-24175e85dace">
+          <mxCell edge="1" parent="1" source="f76d37d4-13ab-47a8-b0af-2bdb8e032331" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;startArrow=diamondThin;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="a29df0cf-4362-497b-976d-52c714eccc3f">
+            <mxGeometry relative="1" x="0.2667" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1820" y="180" />
+                <mxPoint x="1690" y="180" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="XModelElement" link="references/eClassifiers/XModelElement/index.html" id="29825d4d-8054-4467-812f-1fdd50dbc574">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1312.5468288586794" y="-289.9971934708164" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="17021d4f-add2-47fb-9d14-4963ef096996" edge="1" parent="1" source="300eed3b-def9-4eac-91c5-e5aca9eaa28f" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="29825d4d-8054-4467-812f-1fdd50dbc574">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object link="references/eClassifiers/XAnnotation/references/eStructuralFeatures/modelElement/index.html" id="4b5f916b-c08b-4946-9d88-d48ea319eb4f">
+          <mxCell edge="1" parent="1" source="300eed3b-def9-4eac-91c5-e5aca9eaa28f" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;endArrow=diamondThin;endFill=1;edgeStyle=orthogonalEdgeStyle;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="29825d4d-8054-4467-812f-1fdd50dbc574">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="c4a22cff-d0e4-427b-ac42-d7518bbf297b" parent="4b5f916b-c08b-4946-9d88-d48ea319eb4f" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[]" value="modelElement" vertex="1">
+          <mxGeometry relative="1" x="0.7" as="geometry">
+            <mxPoint x="-5" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3ab3870b-99df-48d8-a25c-8d91cfe8e78f" parent="4b5f916b-c08b-4946-9d88-d48ea319eb4f" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[]" value="annotations" vertex="1">
+          <mxGeometry relative="1" x="0.3" as="geometry">
+            <mxPoint x="-85" y="105" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="186b1bf8-7474-4ef1-92fb-9436a5de23b9" edge="1" parent="1" source="3a44c875-0731-4a14-a2d8-71d8867ee28a" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="29825d4d-8054-4467-812f-1fdd50dbc574">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="XStructuralFeature" link="references/eClassifiers/XStructuralFeature/index.html" id="1cadc409-f5fd-472d-95c1-209c5b7cf89e">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1312.487758333535" y="284.9994535873302" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="4806fc08-eb3f-4ea0-b7a2-bcc65a0e0fb4" edge="1" parent="1" source="1e653cf1-f9fe-4bde-bc5b-5833156cb74b" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="1cadc409-f5fd-472d-95c1-209c5b7cf89e">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f01056cc-9195-4340-ad12-c169acf3a830" edge="1" parent="1" source="053e68ee-c506-4202-ac23-4c0d4c59f6b0" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="1cadc409-f5fd-472d-95c1-209c5b7cf89e">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="XMultiplicity" link="references/eClassifiers/XMultiplicity/index.html" id="4df7b26e-c8ee-4624-8f4b-4158c228209d">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1470" y="-290" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="4c995268-e29a-44f8-9122-8d6fb06c838e" edge="1" parent="1" source="4df7b26e-c8ee-4624-8f4b-4158c228209d" target="4df7b26e-c8ee-4624-8f4b-4158c228209d">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="XMember" link="references/eClassifiers/XMember/index.html" id="96544f3a-b7de-4cc3-83ec-0dc60d055dc3">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1312.540221344274" y="120.00104363736125" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="b9d5de1f-6842-425e-871f-24817fabae83" edge="1" parent="1" source="1cadc409-f5fd-472d-95c1-209c5b7cf89e" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="96544f3a-b7de-4cc3-83ec-0dc60d055dc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object link="references/eClassifiers/XClass/references/eStructuralFeatures/members/index.html" id="102694ae-0ce7-4cc4-9cde-95fc914101ff">
+          <mxCell edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;startArrow=diamondThin;edgeStyle=orthogonalEdgeStyle;entryX=1;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;" target="96544f3a-b7de-4cc3-83ec-0dc60d055dc3">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1720" y="35" />
+                <mxPoint x="1720" y="135" />
+              </Array>
+              <mxPoint x="1760" y="35" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="1289200f-9edb-4016-b897-73e6cbeab9e1" parent="102694ae-0ce7-4cc4-9cde-95fc914101ff" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[]" value="members" vertex="1">
+          <mxGeometry relative="1" x="0.7" as="geometry">
+            <mxPoint x="-37" y="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d92a3698-b069-41b5-be68-08e7584190c3" parent="102694ae-0ce7-4cc4-9cde-95fc914101ff" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[]" value="containingClass" vertex="1">
+          <mxGeometry relative="1" x="0.3" as="geometry">
+            <mxPoint x="178" y="-65" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object label="XStringToStringMapEntry" link="references/eClassifiers/XStringToStringMapEntry/index.html" id="98b88194-db81-4cd5-8d2d-edff3d8921b1">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="150" x="880" y="-160" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="details" link="references/eClassifiers/XAnnotation/references/eStructuralFeatures/details/index.html" id="3f013ec6-466c-4573-9111-ca7dd9201477">
+          <mxCell edge="1" parent="1" source="300eed3b-def9-4eac-91c5-e5aca9eaa28f" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;startArrow=diamondThin" target="98b88194-db81-4cd5-8d2d-edff3d8921b1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="XImportDirective" link="references/eClassifiers/XImportDirective/index.html" id="fbb408a1-2972-462b-b08a-2b9728a03c38">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1470.0028893956996" y="-160.000997789478" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="5a98c9d0-6661-4c85-a61f-e7b1b6bc3069" edge="1" parent="1" source="fbb408a1-2972-462b-b08a-2b9728a03c38" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="29825d4d-8054-4467-812f-1fdd50dbc574">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="XTypedElement" link="references/eClassifiers/XTypedElement/index.html" id="a975a2d4-2884-45f9-93d5-7a8f9ac58ceb">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1312.5484440484788" y="50.0104081290599" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="3cbc6604-5e62-462a-9cc5-ae7abd158cb1" edge="1" parent="1" source="a975a2d4-2884-45f9-93d5-7a8f9ac58ceb" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="3a44c875-0731-4a14-a2d8-71d8867ee28a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="type" link="references/eClassifiers/XTypedElement/references/eStructuralFeatures/type/index.html" id="58cc3184-e77e-402e-bab6-11ca9620ed7b">
+          <mxCell edge="1" parent="1" source="a975a2d4-2884-45f9-93d5-7a8f9ac58ceb" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;edgeStyle=orthogonalEdgeStyle;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;" target="a29df0cf-4362-497b-976d-52c714eccc3f">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1403" y="100" />
+                <mxPoint x="1500" y="100" />
+                <mxPoint x="1500" y="180" />
+                <mxPoint x="1630" y="180" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="073ec803-3604-411d-86da-751e11d8cd9b" edge="1" parent="1" source="96544f3a-b7de-4cc3-83ec-0dc60d055dc3" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="a975a2d4-2884-45f9-93d5-7a8f9ac58ceb">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d30e7b99-c4a0-457f-8502-b226efa6526d" edge="1" parent="1" source="41f6966e-9aa0-43a2-ac80-ab525b08f889" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="a975a2d4-2884-45f9-93d5-7a8f9ac58ceb">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="XOperation" link="references/eClassifiers/XOperation/index.html" id="674ffa11-5552-4640-a1bf-ac4ba064019f">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1140.0008424910493" y="220.0036072415237" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="ac2ead98-1ed0-4d75-8335-5829ad20d1c0" edge="1" parent="1" source="674ffa11-5552-4640-a1bf-ac4ba064019f" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="96544f3a-b7de-4cc3-83ec-0dc60d055dc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="exceptions" link="references/eClassifiers/XOperation/references/eStructuralFeatures/exceptions/index.html" id="608b1044-f395-4be1-8ace-bf32ef4fdbbe">
+          <mxCell edge="1" parent="1" source="674ffa11-5552-4640-a1bf-ac4ba064019f" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;startArrow=diamondThin;jumpStyle=arc;" target="a29df0cf-4362-497b-976d-52c714eccc3f">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object link="references/eClassifiers/XOperation/references/eStructuralFeatures/parameters/index.html" id="7aa3b2ed-7df7-49c9-ba25-d00c668def96">
+          <mxCell edge="1" parent="1" source="674ffa11-5552-4640-a1bf-ac4ba064019f" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;startArrow=diamondThin;entryX=0.25;entryY=1;entryDx=0;entryDy=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" target="41f6966e-9aa0-43a2-ac80-ab525b08f889">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="c30bb040-a2ee-4b31-a503-2d3acd9e691c" parent="7aa3b2ed-7df7-49c9-ba25-d00c668def96" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[]" value="parameters" vertex="1">
+          <mxGeometry relative="1" x="0.7" as="geometry">
+            <mxPoint x="-36" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8e4a910c-ef0a-4021-b61f-43440db783bd" parent="7aa3b2ed-7df7-49c9-ba25-d00c668def96" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[]" value="operation" vertex="1">
+          <mxGeometry relative="1" x="0.3" as="geometry">
+            <mxPoint x="-29" y="29" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object label="XDataType" link="references/eClassifiers/XDataType/index.html" id="5cf4df1e-d14e-489e-aeda-2adbaaebb949">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1939.9952051670061" y="20.00343320507551" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="8117900c-83dc-4b98-a413-38ccd8d40d4f" edge="1" parent="1" source="5cf4df1e-d14e-489e-aeda-2adbaaebb949" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="bb059e81-1489-4d36-a9f7-3dd4b1e74584">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6c3778cd-3001-438b-8d4e-6a16dc6f0ebb" edge="1" parent="1" source="47de10cd-4ba8-48d6-b472-b102b53477c4" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="5cf4df1e-d14e-489e-aeda-2adbaaebb949">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="XEnumLiteral" link="references/eClassifiers/XEnumLiteral/index.html" id="b3e64a01-42f5-4b3f-a82d-e2d907bc8b09">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1929.9960402536835" y="-49.99625810099002" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="713c7000-9b85-49f8-b640-23caaa4b46d3" edge="1" parent="1" source="b3e64a01-42f5-4b3f-a82d-e2d907bc8b09" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="3a44c875-0731-4a14-a2d8-71d8867ee28a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object link="references/eClassifiers/XEnum/references/eStructuralFeatures/literals/index.html" id="7c3f9031-db6c-4c28-8a96-ff4fbac5491e">
+          <mxCell edge="1" parent="1" source="47de10cd-4ba8-48d6-b472-b102b53477c4" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;startArrow=diamondThin;edgeStyle=orthogonalEdgeStyle;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="b3e64a01-42f5-4b3f-a82d-e2d907bc8b09">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="2090" y="125" />
+                <mxPoint x="2090" y="-35" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="975e7ef7-02b1-4a90-8db4-b8062e235c87" parent="7c3f9031-db6c-4c28-8a96-ff4fbac5491e" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[]" value="literals" vertex="1">
+          <mxGeometry relative="1" x="0.7" as="geometry">
+            <mxPoint x="-9" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c8868556-a3a0-473e-a6c5-2c9dc5b4a1f5" parent="7c3f9031-db6c-4c28-8a96-ff4fbac5491e" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[]" value="enum" vertex="1">
+          <mxGeometry relative="1" x="0.3" as="geometry">
+            <mxPoint x="-10" y="135" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object label="XTypeParameter" link="references/eClassifiers/XTypeParameter/index.html" id="db8dc30e-7130-4c35-9f49-35eba4421e3e">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1470.0027922312702" y="49.998664436902914" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="39243e0a-9e79-4d73-8c21-9cd51f0130b1" edge="1" parent="1" source="db8dc30e-7130-4c35-9f49-35eba4421e3e" style="exitX=0.5;exitDx=0.0;exitY=0.0;exitDy=0;entryX=0.5;entryDx=0.0;entryY=1.0;entryDy=0;rounded=0;endArrow=block;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;endFill=0" target="3a44c875-0731-4a14-a2d8-71d8867ee28a">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1530" />
+              <mxPoint x="1373" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <object label="bounds" link="references/eClassifiers/XTypeParameter/references/eStructuralFeatures/bounds/index.html" id="aa8724da-42dc-4197-81f9-cb3755a91d2f">
+          <mxCell edge="1" parent="1" source="db8dc30e-7130-4c35-9f49-35eba4421e3e" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;startArrow=diamondThin;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;jumpStyle=arc;" target="a29df0cf-4362-497b-976d-52c714eccc3f">
+            <mxGeometry relative="1" x="0.2353" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1530" y="100" />
+                <mxPoint x="1660" y="100" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="typeParameters" link="references/eClassifiers/XOperation/references/eStructuralFeatures/typeParameters/index.html" id="b9b0115e-4b4e-4c96-b154-367651e2bbef">
+          <mxCell edge="1" parent="1" source="674ffa11-5552-4640-a1bf-ac4ba064019f" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;startArrow=diamondThin;exitX=0;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;entryX=0.25;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;" target="db8dc30e-7130-4c35-9f49-35eba4421e3e">
+            <mxGeometry relative="1" x="0.0355" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1090" y="235" />
+                <mxPoint x="1090" y="20" />
+                <mxPoint x="1500" y="20" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="typeParameters" link="references/eClassifiers/XClassifier/references/eStructuralFeatures/typeParameters/index.html" id="825d49d4-0b2d-4d4a-af8b-fb032a24792f">
+          <mxCell edge="1" parent="1" source="bb059e81-1489-4d36-a9f7-3dd4b1e74584" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;startArrow=diamondThin;edgeStyle=orthogonalEdgeStyle;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="db8dc30e-7130-4c35-9f49-35eba4421e3e">
+            <mxGeometry relative="1" x="-0.1333" y="10" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1790" />
+                <mxPoint x="1560" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="source" link="references/eClassifiers/XAnnotation/references/eStructuralFeatures/source/index.html" id="839246a6-e017-41b4-a77a-00900d269d1d">
+          <mxCell edge="1" parent="1" source="300eed3b-def9-4eac-91c5-e5aca9eaa28f" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;" target="9aa358a7-e7fe-4b2f-944f-f1db927d24a1">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1208" y="-110" />
+                <mxPoint x="1050" y="-110" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object link="references/eClassifiers/XImportDirective/references/eStructuralFeatures/package/index.html" id="67c22990-0cb5-4b91-b336-0680e879ce36">
+          <mxCell edge="1" parent="1" source="fbb408a1-2972-462b-b08a-2b9728a03c38" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;endArrow=diamondThin;endFill=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;" target="fb9267f5-8f7a-4740-a5cc-c434bd488992">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="49de29c0-43df-4d91-90c9-b346056113dc" parent="67c22990-0cb5-4b91-b336-0680e879ce36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[]" value="package" vertex="1">
+          <mxGeometry relative="1" x="0.7" as="geometry">
+            <mxPoint x="25" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="26230cec-29dc-4e1e-8c4f-5f8c6bca307b" parent="67c22990-0cb5-4b91-b336-0680e879ce36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[]" value="importDirectives" vertex="1">
+          <mxGeometry relative="1" x="0.3" as="geometry">
+            <mxPoint x="43" y="-42" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object link="references/eClassifiers/XAnnotationDirective/references/eStructuralFeatures/package/index.html" id="d454c8d9-6a87-4b7a-bdbe-65ff5ea79512">
+          <mxCell edge="1" parent="1" source="9aa358a7-e7fe-4b2f-944f-f1db927d24a1" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;endArrow=diamondThin;endFill=1;jumpStyle=arc;" target="fb9267f5-8f7a-4740-a5cc-c434bd488992">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="6ac9453a-de3c-46f6-abbb-e86a14ee1d6f" parent="d454c8d9-6a87-4b7a-bdbe-65ff5ea79512" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[]" value="package" vertex="1">
+          <mxGeometry relative="1" x="0.7" as="geometry">
+            <mxPoint x="17" y="9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ec07292c-9f78-41ce-9c13-98bb129bcc26" parent="d454c8d9-6a87-4b7a-bdbe-65ff5ea79512" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[]" value="annotationDirectives" vertex="1">
+          <mxGeometry relative="1" x="0.3" as="geometry">
+            <mxPoint x="-159" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
